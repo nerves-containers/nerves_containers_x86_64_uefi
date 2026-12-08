@@ -17,6 +17,7 @@ follows:
 * Changes
   * Support Nerves 2
   * Update the Linux kernel from 6.12.48 to 6.18.67
+  * Remove `rngd`, which newer kernels don't need
   * Enable the kernel options for legacy iptables and cgroup v1, which are opt-in on newer kernels
 
 * Package updates
