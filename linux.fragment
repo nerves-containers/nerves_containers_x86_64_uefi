@@ -97,3 +97,15 @@ CONFIG_VXLAN=m
 # those fail to auto-load for me on some hardware
 CONFIG_R8169=y
 CONFIG_USB_HID=y
+CONFIG_OVERLAY_FS=y
+# Legacy iptables and cgroup v1 are opt-in on newer kernels. balena-engine uses
+# iptables-legacy and erlinit mounts the cgroup v1 controllers.
+CONFIG_MEMCG_V1=y
+CONFIG_CPUSETS_V1=y
+CONFIG_NETFILTER_XTABLES_LEGACY=y
+CONFIG_IP_NF_FILTER=m
+CONFIG_IP_NF_NAT=m
+CONFIG_IP_NF_MANGLE=m
+CONFIG_IP_NF_RAW=m
+CONFIG_NETFILTER_XT_MATCH_ADDRTYPE=m
+CONFIG_NETFILTER_XT_MATCH_CONNTRACK=m
