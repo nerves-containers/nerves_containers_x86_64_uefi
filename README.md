@@ -10,7 +10,7 @@ This is the base Nerves System configuration for an [UP Board](https://up-board.
 | CPU                  | Intel                           |
 | Memory               | 512 MB+ DRAM                    |
 | Storage              | Hard disk/SSD/etc. (/dev/sda)   |
-| Linux kernel         | 5.10                            |
+| Linux kernel         | 6.18                            |
 | IEx terminal         | Display - tty0                  |
 | Hardware I/O         | None (UP board FPGA patch not included) |
 | Ethernet             | Yes                             |
