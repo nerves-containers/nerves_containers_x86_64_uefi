@@ -1,22 +1,12 @@
 # Changelog
 
-This project does NOT follow semantic versioning. The version increases as
-follows:
+This system has its own version numbers.
 
-1. Major version updates are breaking updates to the build infrastructure.
-   These should be very rare.
-2. Minor version updates are made for every major Buildroot release. This
-   may also include Erlang/OTP and Linux kernel updates. These are made four
-   times a year shortly after the Buildroot releases.
-3. Patch version updates are made for Buildroot minor releases, Erlang/OTP
-   releases, and Linux kernel updates. They're also made to fix bugs and add
-   features to the build infrastructure.
-
-## v1.35.5
+## v2.0.0
 
 * Changes
   * Support Nerves 2
-  * Update the Linux kernel from 6.12.48 to 6.18.67
+  * Update the Linux kernel from 6.12.48 to 6.18.68
   * Remove `rngd`, which newer kernels don't need
   * Enable the kernel options for legacy iptables and cgroup v1, which are opt-in on newer kernels
 
