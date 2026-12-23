@@ -2,6 +2,11 @@
 
 This system has its own version numbers.
 
+## v2.0.2
+
+* Package updates
+  * Linux 6.18.71
+
 ## v2.0.1
 
 * Package updates
